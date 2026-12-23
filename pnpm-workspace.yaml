@@ -5,20 +5,20 @@ packages:
 dedupePeers: true
 
 catalog:
-  rolldown: 1.4.0
-  rolldown-plugin-dts: 0.30.5
-  turbo: 2.11.14
+  rolldown: 1.5.0
+  rolldown-plugin-dts: 0.31.2
+  turbo: 2.11.16
   typescript: 7.0.2
   valibot: 1.6.0
   vitest: &vitest_ver 5.1.0
-  '@biomejs/biome': 2.6.10
+  '@biomejs/biome': 2.6.11
   '@fast-check/vitest': 0.6.2
   '@gahojin-inc/aws-lambda-mock-context': 2026.8.0
   '@middy/core': &middy_ver 7.9.2
   '@middy/util': *middy_ver
   '@serverless/event-mocks': 1.1.1
-  '@types/aws-lambda': 8.10.164
-  '@types/node': 26.6.11
+  '@types/aws-lambda': 8.10.165
+  '@types/node': 26.6.12
   '@valibot/i18n': 1.4.0
   '@vitest/coverage-v8': *vitest_ver
 
